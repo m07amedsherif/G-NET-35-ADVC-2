@@ -1,0 +1,14 @@
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\bin\Debug\net8.0\G-NET-35-ADVC-2.exe
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\bin\Debug\net8.0\G-NET-35-ADVC-2.deps.json
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\bin\Debug\net8.0\G-NET-35-ADVC-2.runtimeconfig.json
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\bin\Debug\net8.0\G-NET-35-ADVC-2.dll
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\bin\Debug\net8.0\G-NET-35-ADVC-2.pdb
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.AssemblyInfoInputs.cache
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.AssemblyInfo.cs
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.csproj.CoreCompileInputs.cache
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.dll
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\refint\G-NET-35-ADVC-2.dll
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.pdb
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\G-NET-35-ADVC-2.genruntimeconfig.cache
+D:\Programming\G-NET-35-ADVC-2\G-NET-35-ADVC-2\obj\Debug\net8.0\ref\G-NET-35-ADVC-2.dll
